@@ -1,4 +1,5 @@
-To do:
+Functionalities:
+
 - Login Screen
 - Registration Screen
 - Main menu Screen
