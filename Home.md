@@ -6,18 +6,18 @@ You can create your own workout which is a set of exercises. When you have creat
 
 Team members:
 
-Jakub Jałmużna
+    Jakub Jałmużna
 
-Bartosz Niedźwiedzki
+    Bartosz Niedźwiedzki
 
-Piotr Warnowski
+    Piotr Warnowski
 
 
 Technologies used:
 
--Android Studio (Kotlin)
+    -Android Studio (Kotlin)
 
--Firebase
+    -Firebase
 
 
 Functionalities to implement:
