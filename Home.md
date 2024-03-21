@@ -22,7 +22,6 @@ Functionalities to implement:
 - 'Settings' Screen
 - 'Create Exercise' Screen
 - 'Create Workout' Screen
-    -add exercise to workout
 - Add Exercise to Workout
 - Start Workout
 - Add Timer to workout/exercise
