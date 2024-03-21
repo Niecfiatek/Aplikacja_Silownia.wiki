@@ -20,7 +20,7 @@ Technologies used:
     -Firebase
 
 
-Functionalities to implement:
+Functionalities:
 
 - 'Login' Screen
 - 'Registration' Screen
