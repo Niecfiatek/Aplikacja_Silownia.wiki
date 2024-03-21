@@ -29,8 +29,11 @@ Functionalities to implement:
 - 'Settings' Screen
 - 'Create Exercise' Screen
 - 'Create Workout' Screen
-- Add Exercise to Workout
-- Start Workout
-- Add Timer to workout/exercise
-- Calendar
-- History
+- Adding Exercise to Workout
+- Starting Workout
+- Create Timer
+- Adding Timer to workout/exercise
+- Create self-updating calendar (always displays current month)
+- Adding workout to specific day at calendar
+- Comparing two results of the same exercise
+- Comparing two results of the same workout
